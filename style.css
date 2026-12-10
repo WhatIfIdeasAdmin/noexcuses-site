@@ -1,0 +1,18 @@
+:root{--bg:#f4f6f9;--surface:#fff;--ink:#1c1f24;--dim:#555c66;--accent:#2f4fb5;--line:#dde2ea}
+@media (prefers-color-scheme: dark){:root{--bg:#111418;--surface:#1b2027;--ink:#e8eaed;--dim:#a2aab4;--accent:#8ca0ff;--line:#2c333c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{padding:48px 16px 16px}
+h1{font-size:40px;margin:0}
+h2{font-size:20px;margin:28px 0 8px}
+.lede{font-size:19px;color:var(--dim);margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h2{margin-top:0;font-size:17px}
+.card p{margin:0;color:var(--dim)}
+.note{color:var(--dim);font-size:14px;margin-top:28px}
+footer{padding:32px 16px 48px;color:var(--dim);font-size:14px}
+a{color:var(--accent)}
+.doc h2{font-size:18px}
+.doc li{margin:4px 0}
